@@ -1,4 +1,5 @@
 int resultado = 800;
+const PI = 3.14;  // Uma varivel constante que não será alterada ao decorrer do código
 
 void main() {
 
