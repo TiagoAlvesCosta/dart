@@ -20,7 +20,7 @@ class Mundo {
 
     Mundo();
 
-    void duplicaGravidade() {
-        this.gravidade = this.gravidade * 2;
+    static void duplicaGravidade() {
+        gravidade = gravidade * 2;
     }
 }

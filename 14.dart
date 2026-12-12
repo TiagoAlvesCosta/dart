@@ -17,6 +17,6 @@ class Pessoa {
     String telefone = '41997290299';
 
     void apresentar() {
-        print(this.nome)
+        print(this.nome);
     }
 }

@@ -1,7 +1,7 @@
 void main() {
 
     Pessoa pessoa1 = Pessoa('Tiago', 25, telefone: '41997290299');
-    pessoa1.apresentar();
+    pessoa1.apresenta();
 
 }
 
@@ -25,9 +25,9 @@ class Pessoa {
     }
 
     // Método GET
-    int get idade (
+    int get idade {
         return this._idade;
-    )
+    }
 
     // Métodos da Classe - Funções
     void apresenta() {

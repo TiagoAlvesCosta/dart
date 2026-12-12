@@ -7,22 +7,22 @@ void main() {
   }
 
   bool condicao = true;
-  int i = 1;
+  int a = 1;
   while (condicao) {  // while so funciona se a condicao for verdadeira, caso contrario ele sai do loop
-    print(i);
-    i++;
-    if (i > 5) {
+    print(a);
+    a++;
+    if (a > 5) {
       condicao = false;  // Condição para sair do loop
     }
   }
 
-  bool condicao = true;
-  int i = 1;
+  bool condicao1 = true;
+  int b = 1;
   do {
-    print(i);
-    i++;
+    print(b);
+    b++;
     if (i > 5) {
-      condicao = false;  // Condição para sair do loop
+      condicao1 = false;  // Condição para sair do loop
     }
-  } while (condicao);  // do while executa o bloco de código pelo menos uma vez, mesmo que a condição seja falsa
+  } while (condicao1);  // do while executa o bloco de código pelo menos uma vez, mesmo que a condição seja falsa
 }

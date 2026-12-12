@@ -30,7 +30,7 @@ class Pai extends Pessoa {  // ao extender da classe Pessoa, a classe Pai ganha 
 
     Pai(nome, idade, this.profissao) : super(nome, idade); // super faz referencia ao construtor da classe Pessoa
 
-    @overrride  // Sobrescrever o Método apresentar() da classe Pessoa 
+    @override  // Sobrescrever o Método apresentar() da classe Pessoa 
     void apresenta() {
         print('Ola meu nome é $nome e tenho $idade anos e minha profissão é $profissao');
     }
@@ -40,9 +40,9 @@ class Filho extends Pai {
 
     String escola =''; 
 
-    Pai(nome, idade, this.escola) : super(nome, idade, '');  // as aspas vazia depois da idade é a profissao herdada da classe Pai
+    Filho(nome, idade, this.escola) : super(nome, idade, '');  // as aspas vazia depois da idade é a profissao herdada da classe Pai
 
-    @overrride 
+    @override 
     void apresenta() {
         print('Ola meu nome é $nome e tenho $idade anos e estudo no colegio $escola');
     }
