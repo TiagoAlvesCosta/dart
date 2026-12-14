@@ -3,6 +3,7 @@ void main() {
   String nome = 'Tiago';
   String clima = 'Sol'; 
 
+  // ignore: dead_code - Linha que faz com que desconsidere a sublinhagem em amarelo
   print(condicao ? 'Condiçao verdadeira': 'Condiçao falsa');  // (condiçao - ?(if) - true:false); 
 
   print( 2 > 3 ? 'Menor': 'Maior');
